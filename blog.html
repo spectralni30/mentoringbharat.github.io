@@ -38,9 +38,19 @@
         .glass-nav { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(0,0,0,0.05); }
         .animate-fade-in { animation: fadeIn 1s ease-out; }
         @keyframes fadeIn { from { opacity:0; transform: translateY(12px);} to { opacity:1; transform: translateY(0);} }
+        /* Footer quick links styling */
+        .footer-quick-links a {
+            color: #c8d4ff;
+            transition: color 0.2s ease;
+        }
+        .footer-quick-links a:hover {
+            color: #ffffff;
+        }
     </style>
 </head>
 <body class="font-sans text-slate-700 bg-slate-50 antialiased">
+
+    <!-- Background motif removed -->
 
     <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -57,6 +67,7 @@
                     <a href="mentoring-ay-2023-2024.html" class="text-sm font-medium text-slate-600 hover:text-saffron transition-colors">Mentoring</a>
                     <a href="alumnireg.html" class="text-sm font-medium text-slate-600 hover:text-saffron transition-colors">Registration</a>
                     <a href="media.html" class="text-sm font-medium text-slate-600 hover:text-saffron transition-colors">Media & Allies</a>
+                    <a href="social.html" class="text-sm font-medium text-slate-600 hover:text-saffron transition-colors">Socials</a>
                     <a href="blog.html" class="text-sm font-medium text-saffron font-semibold transition-colors">Blog</a>
                 </div>
 
@@ -74,6 +85,7 @@
                 <a href="mentoring-ay-2023-2024.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-orange-50 hover:text-saffron">Mentoring</a>
                 <a href="alumnireg.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-orange-50 hover:text-saffron">Registration</a>
                 <a href="media.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-orange-50 hover:text-saffron">Media & Allies</a>
+                <a href="social.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-orange-50 hover:text-saffron">Socials</a>
                 <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-saffron bg-orange-50">Blog</a>
             </div>
         </div>
@@ -142,11 +154,14 @@
                 </div>
                 <div>
                     <h5 class="text-white font-semibold mb-4">Quick Links</h5>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="mentor.html" class="hover:text-white transition-colors">About</a></li>
-                        <li><a href="mentoring-ay-2023-2024.html" class="hover:text-white transition-colors">Mentoring</a></li>
+                    <ul class="space-y-2 text-sm footer-quick-links">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="mentor.html" class="hover:text-white transition-colors">About Mentor</a></li>
+                        <li><a href="mentoring-ay-2023-2024.html" class="hover:text-white transition-colors">Mentoring Program</a></li>
                         <li><a href="alumnireg.html" class="hover:text-white transition-colors">Registration</a></li>
                         <li><a href="media.html" class="hover:text-white transition-colors">Media & Allies</a></li>
+                        <li><a href="social.html" class="hover:text-white transition-colors">Socials</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
                     </ul>
                 </div>
                 <div>
@@ -157,7 +172,7 @@
             </div>
             <div class="border-t border-slate-900 pt-8 text-center text-sm">
                 <p>&copy; Mentoring Bharat - Global IIT-IIM Alumni Support Group. All rights reserved.</p>
-                <p class="mt-2 text-xs opacity-70">Website created by <a href="https://www.linkedin.com/in/nitesh4004/" target="_blank" class="text-saffron hover:text-white transition-colors underline decoration-dotted">Nitesh K</a></p>
+                <p class="mt-2 text-xs opacity-70">Website crafted by <a href="https://www.linkedin.com/in/nitesh4004/" target="_blank" class="text-saffron hover:text-white transition-colors underline decoration-dotted">Nitesh K [IITG]</a></p>
             </div>
         </div>
     </footer>
